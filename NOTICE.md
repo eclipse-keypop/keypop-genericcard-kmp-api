@@ -52,4 +52,5 @@ Keypop Reader KMP API (3.0.0)
 Both are carried to the consumers of this API: the Kotlin standard library as a `compile`
 dependency of the JVM module and a `runtime` dependency of the root module, and the Reader API as
 an `api` dependency, two of its interfaces being extended here and two of its types named in a
-signature. The build also uses Dokka to generate the documentation, but neither is published nor redistributed.
+signature. The build also uses Dokka to generate the documentation, but it is
+neither published nor redistributed.
