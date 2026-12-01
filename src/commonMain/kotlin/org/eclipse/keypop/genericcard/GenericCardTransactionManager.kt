@@ -50,17 +50,17 @@ public interface GenericCardTransactionManager : IsoCardTransactionManager {
 
   /**
    * [Normative definition -- Terminal Generic Card API 2.0, Get Last Execution
-   * Response](https://docs.terminal-api.calypsonet.org/genericcard/latest-2.0/#op_GenericCardTransactionManager_getLastExecutionResponse)
-   *
-   * @since 2.0.0
-   */
-  public fun getLastExecutionResponse(commandId: Int): ByteArray?
-
-  /**
-   * [Normative definition -- Terminal Generic Card API 2.0, Get Last Execution
    * Responses](https://docs.terminal-api.calypsonet.org/genericcard/latest-2.0/#op_GenericCardTransactionManager_getLastExecutionResponses)
    *
    * @since 2.0.0
    */
   public fun getLastExecutionResponses(): List<ByteArray>
+
+  /**
+   * [Normative definition -- Terminal Generic Card API 2.0, Get Last Execution
+   * Response](https://docs.terminal-api.calypsonet.org/genericcard/latest-2.0/#op_GenericCardTransactionManager_getLastExecutionResponse)
+   *
+   * @since 2.0.0
+   */
+  public fun getLastExecutionResponse(commandId: Int): ByteArray?
 }
