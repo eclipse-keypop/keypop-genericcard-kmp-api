@@ -57,10 +57,10 @@ public interface GenericCardTransactionManager : IsoCardTransactionManager {
   public fun getLastExecutionResponses(): List<ByteArray>
 
   /**
-   * [Normative definition -- Terminal Generic Card API 2.0, Get Last Execution
-   * Response](https://docs.terminal-api.calypsonet.org/genericcard/latest-2.0/#op_GenericCardTransactionManager_getLastExecutionResponse)
+   * [Normative definition -- Terminal Generic Card API 2.0, Last Execution
+   * Response](https://docs.terminal-api.calypsonet.org/genericcard/latest-2.0/#op_GenericCardTransactionManager_lastExecutionResponse)
    *
    * @since 2.0.0
    */
-  public fun getLastExecutionResponse(commandId: Int): ByteArray?
+  public fun lastExecutionResponse(commandId: Int): ByteArray?
 }
