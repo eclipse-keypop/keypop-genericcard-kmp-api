@@ -21,6 +21,14 @@ import org.eclipse.keypop.reader.transaction.spi.IsoCardTransactionManager
  */
 public interface GenericCardTransactionManager : IsoCardTransactionManager {
   /**
+   * [Normative definition -- Terminal Generic Card API 2.0,
+   * `lastExecutionResponses`](https://docs.terminal-api.calypsonet.org/genericcard/latest-2.0/#prop_GenericCardTransactionManager_lastExecutionResponses)
+   *
+   * @since 2.0.0
+   */
+  public val lastExecutionResponses: List<ByteArray>
+
+  /**
    * [Normative definition -- Terminal Generic Card API 2.0, Prepare
    * Command](https://docs.terminal-api.calypsonet.org/genericcard/latest-2.0/#op_GenericCardTransactionManager_prepareCommand)
    *
@@ -47,14 +55,6 @@ public interface GenericCardTransactionManager : IsoCardTransactionManager {
       apdu: ByteArray,
       maxDurationUs: Long
   ): GenericCardTransactionManager
-
-  /**
-   * [Normative definition -- Terminal Generic Card API 2.0, Get Last Execution
-   * Responses](https://docs.terminal-api.calypsonet.org/genericcard/latest-2.0/#op_GenericCardTransactionManager_getLastExecutionResponses)
-   *
-   * @since 2.0.0
-   */
-  public fun getLastExecutionResponses(): List<ByteArray>
 
   /**
    * [Normative definition -- Terminal Generic Card API 2.0, Last Execution
