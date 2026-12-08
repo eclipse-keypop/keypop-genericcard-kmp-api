@@ -19,7 +19,7 @@ package org.eclipse.keypop.genericcard
  */
 public object GenericCardApiProperties {
   /**
-   * [Normative definition -- Terminal Generic Card API 2.0,
+   * [Normative definition -- Terminal Generic Card API 2.0, Generic Card API Properties, row
    * `VERSION`](https://docs.terminal-api.calypsonet.org/genericcard/latest-2.0/#type_GenericCardApiProperties)
    *
    * @since 2.0.0
