@@ -18,6 +18,11 @@ package org.eclipse.keypop.genericcard
  * @since 2.0.0
  */
 public object GenericCardApiProperties {
-  /** @since 2.0.0 */
+  /**
+   * [Normative definition -- Terminal Generic Card API 2.0,
+   * `VERSION`](https://docs.terminal-api.calypsonet.org/genericcard/latest-2.0/#type_GenericCardApiProperties)
+   *
+   * @since 2.0.0
+   */
   public const val VERSION: String = "2.0"
 }
