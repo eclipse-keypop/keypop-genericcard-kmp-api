@@ -29,6 +29,14 @@ public interface GenericCardTransactionManager : IsoCardTransactionManager {
   public val lastExecutionResponses: List<ByteArray>
 
   /**
+   * [Normative definition -- Terminal Generic Card API 2.0, Last Execution
+   * Response](https://docs.terminal-api.calypsonet.org/genericcard/latest-2.0/#op_GenericCardTransactionManager_lastExecutionResponse)
+   *
+   * @since 2.0.0
+   */
+  public fun lastExecutionResponse(commandId: Int): ByteArray?
+
+  /**
    * [Normative definition -- Terminal Generic Card API 2.0, Prepare
    * Command](https://docs.terminal-api.calypsonet.org/genericcard/latest-2.0/#op_GenericCardTransactionManager_prepareCommand)
    *
@@ -55,12 +63,4 @@ public interface GenericCardTransactionManager : IsoCardTransactionManager {
       apdu: ByteArray,
       maxDurationUs: Long
   ): GenericCardTransactionManager
-
-  /**
-   * [Normative definition -- Terminal Generic Card API 2.0, Last Execution
-   * Response](https://docs.terminal-api.calypsonet.org/genericcard/latest-2.0/#op_GenericCardTransactionManager_lastExecutionResponse)
-   *
-   * @since 2.0.0
-   */
-  public fun lastExecutionResponse(commandId: Int): ByteArray?
 }
